@@ -1,0 +1,23 @@
+# Compiled class files
+*.class
+bin/
+out/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+
+# Do NOT ignore data/tasks.dat on purpose - we ship a small sample file
+# as proof of local storage. Remove this file locally if it contains
+# your own personal task data before your first commit.
